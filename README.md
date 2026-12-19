@@ -1,6 +1,8 @@
 # Spore Tunnel
 
-> Forked from [bore-tunnel-gui](https://github.com/Rastrian/bore-tunnel-gui) (MIT).
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+> Forked from [bore-tunnel-gui](https://github.com/Rastrian/bore-tunnel-gui) (MITNC-1.0).
 
 A desktop app for Windows and macOS that exposes local TCP services — Minecraft
 servers, game hosts, dev web servers — to the internet through a **Bore** or
